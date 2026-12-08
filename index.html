@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำตัว | อาทิตย์</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Prompt', sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            max-width: 480px;
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            padding: 40px 30px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #3b82f6;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 4px;
+        }
+
+        .role {
+            font-size: 1rem;
+            color: #3b82f6;
+            margin-bottom: 20px;
+        }
+
+        .bio {
+            font-size: 0.95rem;
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .info-list {
+            text-align: left;
+            background-color: #f8fafc;
+            padding: 16px 20px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            font-size: 0.9rem;
+            color: #475569;
+            line-height: 1.8;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 28px;
+        }
+
+        .skill-tag {
+            background-color: #eff6ff;
+            color: #2563eb;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .btn-primary {
+            background-color: #3b82f6;
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1.5px solid #cbd5e1;
+            color: #475569;
+        }
+
+        .btn-outline:hover {
+            border-color: #94a3b8;
+            background-color: #f8fafc;
+            transform: translateY(-2px);
+        }
+        body {
+  
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), 
+                      url('Plan.jpg');
+    background-size: cover;       /* ขยายรูปให้เต็มหน้าจอพอดี */
+    background-position: center;  /* จัดกึ่งกลางรูปภาพ */
+    background-repeat: no-repeat; /* ไม่ให้รูปแสดงซ้ำ */
+    background-attachment: fixed; 
+
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Arthit" alt="รูปโปรไฟล์" class="profile-img">
+        
+        <h1>อาทิตย์ (เม่น)</h1>
+        <p class="role">นักศึกษาสายเทคโนโลยี & Web Developer</p>
+        
+        <p class="bio">
+            สวัสดีครับ ยินดีที่ได้รู้จัก! ผมนายเม่น  ชอบเขียนโค้ด ออกแบบหน้าเว็บไซต์ 
+            และเรียนรู้เทคโนโลยีใหม่ๆ ยามว่างชอบฟังเพลง ออกกำลังกาย และเล่นเกม
+        </p>
+
+        <div class="info-list">
+            <div><strong>อายุ:</strong> 21 ปี</div>
+            <div><strong>การศึกษา:</strong> ปริญญาตรี ด้านวิทยาการคอมพิวเตอร์</div>
+            <div><strong>ความสนใจ:</strong> พัฒนาเว็บ, ออกแบบ UI/UX, การถ่ายภาพ</div>
+        </div>
+
+        <div class="skills">
+            <span class="skill-tag">HTML / CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Figma</span>
+        </div>
+
+        <div class="contact-links">
+            <a href="mailto:arthit.dev@example.com" class="btn btn-primary">ติดต่อทางอีเมล</a>
+            <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
+        </div>
+    </div>
+
+</body>
+</html>
